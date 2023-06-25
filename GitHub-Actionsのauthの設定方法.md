@@ -1,3 +1,5 @@
+https://github.com/google-github-actions/auth#setup
+
 ```sh
 export PROJECT_ID=hagiyama
 gcloud iam service-accounts create "github-actions" \
