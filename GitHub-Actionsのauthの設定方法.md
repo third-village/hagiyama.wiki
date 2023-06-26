@@ -34,3 +34,14 @@ gcloud iam workload-identity-pools providers describe "github-actions-provider" 
   --workload-identity-pool="github-actions" \
   --format="value(name)"
 ```
+
+Imageをpushする権限とGCEにデプロイする権限を追加
+
+```
+gcloud projects add-iam-policy-binding hagiyama \
+--member=serviceAccount:github-actions@hagiyama.iam.gserviceaccount.com \
+--role=roles/artifactregistry.writer
+gcloud projects add-iam-policy-binding hagiyama \
+--member=serviceAccount:github-actions@hagiyama.iam.gserviceaccount.com \
+--role=roles/compute.instanceAdmin.v1
+```
