@@ -44,4 +44,7 @@ gcloud projects add-iam-policy-binding hagiyama \
 gcloud projects add-iam-policy-binding hagiyama \
   --member=serviceAccount:github-actions@hagiyama.iam.gserviceaccount.com \
   --role=roles/compute.instanceAdmin.v1
+gcloud projects add-iam-policy-binding hagiyama \
+--member=serviceAccount:github-actions@hagiyama.iam.gserviceaccount.com \
+--role=roles/iam.serviceAccountUser
 ```
